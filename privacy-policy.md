@@ -85,7 +85,7 @@
 
 개인정보 처리방침에 관한 문의사항이 있으시면 아래로 연락해 주십시오.
 
-- **이메일:** zosime1025@gmail.com
+- **이메일:** zosime.support@gmail.com
 
 ---
 
